@@ -15,7 +15,7 @@ const Timeline = ({ onBack }) => {
         {
             date: "Growing Up",
             title: "By Your Side",
-            description: "Through school years and teenagers years. Watching you become the amazing woman you are today has been my favorite journey.",
+            description: "We weren't together every day. Sometimes I just saw you from a distance, sometimes I only heard your name. But even then… you meant more to me than I ever showed.",
             icon: "🌱",
             color: "#98FB98"
         },
